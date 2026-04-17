@@ -1,0 +1,10 @@
+#!/opt/java/jdk-24.0.1/bin/java --source 24 --enable-preview
+
+/**
+ * Another example but using shebang
+ * to directly run java source code
+ * straight from the terminal.
+ */
+void main(){
+	IO.println("Hello Shebang");
+}
